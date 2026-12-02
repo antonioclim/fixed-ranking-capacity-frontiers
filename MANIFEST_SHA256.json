@@ -1,0 +1,15 @@
+{
+  ".gitignore": "da14fec7771b1619be4356db1504632e363ae90b4a1dd5e0c82ceec141b370a6",
+  "CITATION.cff": "e174e7b81454a161cd723e8a91a3166c5540232bf875bd2166f9c9ad34712409",
+  "LICENSE": "2c27b30e1904206c71570ce75f9dba2919d5243e00c7a7f889f4478c5c25c686",
+  "LICENSING.md": "ee5269bfe812c13dd0476b8e05bcfc1d3175f4c71ddd0f58c2176a62c6eee8aa",
+  "MATHEMATICAL_RESULTS.md": "e39bf23ce8fa1c3c14b5d177aba24ec311919a69a2eb3f10b0f1c1933ed65829",
+  "README.md": "6173ad8c73abe72b068999b287a9bab413ee5f8f43c8c5bdd6ac84aee5fcbf82",
+  "code/check_empirical.py": "c15a4e8e6239730dd7576589ab0d4ff71eb3d33f6bd6c10090d9b2757bd07138",
+  "code/frontier.py": "f2e8671626ec17f75104314b0982cad9c94f8fc1e398566aab531113518d6226",
+  "code/run_empirical.py": "45df7b0693a29687c4d7ba0743313c2f58aa38bb220b96cce7946552e9dccbab",
+  "code/validate_frontier.py": "f892b94337731b0088191bbb2f3959fd871c60c7c31ac5687022c941ab2d6331",
+  "prepare_inputs.py": "b195b526d4eb76aa0a53fbe2d167a0ca3d5a5158a87fe7c1d1922b323ca7bea6",
+  "requirements.txt": "16b4b5ff39167dd6ead96b6677ae26fc4c2f1e7228d6606a5818e19d5c9cfefe",
+  "verify_bundle.py": "db62755a74cb1554fbd56f96585e92fb960819d8d43ecee835a37b472de17676"
+}
